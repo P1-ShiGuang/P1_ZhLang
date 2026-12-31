@@ -1,0 +1,703 @@
+{
+  "MiniMaxH3ChainPlanModern": {
+    "display_name": "生产计划（段数表）",
+    "inputs": {
+      "plan_json": {
+        "name": "段数脚本（JSON）"
+      },
+      "chain_policy": {
+        "name": "生成策略（衔接/音频）"
+      },
+      "run_name": {
+        "name": "运行名（续跑必须同名）"
+      },
+      "generation_fingerprint": {
+        "name": "版本指纹（换模型就改它）"
+      },
+      "width": {
+        "name": "宽"
+      },
+      "height": {
+        "name": "高"
+      },
+      "encode_mode": {
+        "name": "编码模式"
+      },
+      "crop": {
+        "name": "裁剪"
+      },
+      "default_duration_seconds": {
+        "name": "默认每段秒数"
+      },
+      "default_steps": {
+        "name": "默认步数"
+      },
+      "base_seed": {
+        "name": "基础种子"
+      },
+      "segment_crf": {
+        "name": "片段画质 CRF"
+      },
+      "video_blend_frames": {
+        "name": "视频混合帧数"
+      },
+      "plan_json_input": {
+        "name": "外部脚本输入"
+      },
+      "project_assets": {
+        "name": "项目资产（运行名/参考来源）"
+      }
+    }
+  },
+  "MiniMaxH3ChainPlan": {
+    "display_name": "生产计划（旧版）",
+    "inputs": {
+      "plan_json": {
+        "name": "段数脚本（JSON）"
+      },
+      "run_name": {
+        "name": "运行名（续跑必须同名）"
+      },
+      "generation_fingerprint": {
+        "name": "版本指纹（换模型就改它）"
+      },
+      "width": {
+        "name": "宽"
+      },
+      "height": {
+        "name": "高"
+      },
+      "context_length": {
+        "name": "上下文帧数"
+      },
+      "encode_mode": {
+        "name": "编码模式"
+      },
+      "anchor_mode": {
+        "name": "锚定方式"
+      },
+      "crop": {
+        "name": "裁剪"
+      },
+      "audio_mode": {
+        "name": "音频模式"
+      },
+      "audio_context_length": {
+        "name": "音频上下文帧数"
+      },
+      "default_duration_seconds": {
+        "name": "默认每段秒数"
+      },
+      "default_steps": {
+        "name": "默认步数"
+      },
+      "base_seed": {
+        "name": "基础种子"
+      },
+      "segment_crf": {
+        "name": "片段画质 CRF"
+      },
+      "video_blend_frames": {
+        "name": "视频混合帧数"
+      },
+      "continuation_mode": {
+        "name": "衔接方式"
+      },
+      "plan_json_input": {
+        "name": "外部脚本输入"
+      },
+      "chain_policy": {
+        "name": "生成策略（衔接/音频）"
+      },
+      "project_assets": {
+        "name": "项目资产（运行名/参考来源）"
+      }
+    }
+  },
+  "MiniMaxH3ChainPlanStudio": {
+    "display_name": "导演台（时间轴）",
+    "inputs": {
+      "plan": {
+        "name": "计划"
+      },
+      "source_timeline": {
+        "name": "源素材时间轴"
+      },
+      "start_clip": {
+        "name": "从第几段开始"
+      },
+      "scene_range": {
+        "name": "只跑这段区间"
+      },
+      "verify_resume_history": {
+        "name": "校验断点历史"
+      },
+      "tagged_references": {
+        "name": "标签参考（Ref2VA）"
+      },
+      "plan_json": {
+        "name": "段数脚本（JSON）"
+      },
+      "run_name": {
+        "name": "运行名（续跑必须同名）"
+      },
+      "generation_fingerprint": {
+        "name": "版本指纹（换模型就改它）"
+      },
+      "width": {
+        "name": "宽"
+      },
+      "height": {
+        "name": "高"
+      },
+      "context_length": {
+        "name": "上下文帧数"
+      },
+      "encode_mode": {
+        "name": "编码模式"
+      },
+      "anchor_mode": {
+        "name": "锚定方式"
+      },
+      "crop": {
+        "name": "裁剪"
+      },
+      "audio_mode": {
+        "name": "音频模式"
+      },
+      "audio_context_length": {
+        "name": "音频上下文帧数"
+      },
+      "default_duration_seconds": {
+        "name": "默认每段秒数"
+      },
+      "default_steps": {
+        "name": "默认步数"
+      },
+      "base_seed": {
+        "name": "基础种子"
+      },
+      "segment_crf": {
+        "name": "片段画质 CRF"
+      },
+      "video_blend_frames": {
+        "name": "视频混合帧数"
+      },
+      "continuation_mode": {
+        "name": "衔接方式"
+      },
+      "chain_policy": {
+        "name": "生成策略（衔接/音频）"
+      },
+      "project_assets": {
+        "name": "项目资产（运行名/参考来源）"
+      },
+      "alternate_take_json": {
+        "name": "备选镜头脚本"
+      },
+      "working_branch_id": {
+        "name": "工作分支"
+      }
+    }
+  },
+  "MiniMaxH3ChainScenePromptEditor": {
+    "display_name": "镜头提示词编辑器",
+    "inputs": {
+      "plan": {
+        "name": "计划（直接改这段的提示词）"
+      }
+    }
+  },
+  "MiniMaxH3ChainRichScenePromptEditor": {
+    "display_name": "镜头提示词编辑器（增强）",
+    "inputs": {
+      "plan": {
+        "name": "计划（直接改这段的提示词）"
+      }
+    }
+  },
+  "MiniMaxH3ChainPreflight": {
+    "display_name": "开跑前预检",
+    "inputs": {
+      "plan": {
+        "name": "计划"
+      },
+      "source_timeline": {
+        "name": "源素材时间轴"
+      },
+      "start_clip": {
+        "name": "从第几段开始"
+      },
+      "scene_range": {
+        "name": "只跑这段区间"
+      },
+      "verify_resume_history": {
+        "name": "校验断点历史"
+      },
+      "tagged_references": {
+        "name": "标签参考（Ref2VA）"
+      }
+    }
+  },
+  "MiniMaxH3GenerationProfile": {
+    "display_name": "生成档案（每段怎么接上一段）",
+    "inputs": {
+      "scene_continuity": {
+        "name": "画面怎么接",
+        "options": {
+          "Visual continuity": "画面延续（带一点上一段画面）",
+          "Independent scenes": "各自独立（不带上一段）",
+          "Hard picture + protected audio": "画面+声音都硬接（推荐）",
+          "Hard picture + smooth audio": "画面硬接，声音软一点"
+        }
+      },
+      "audio_profile": {
+        "name": "声音怎么来",
+        "options": {
+          "Generate audio": "自己生成，段间连着（推荐）",
+          "Generate fresh audio per scene": "每段声音重新开始",
+          "Lip-sync to source audio": "跟源音频对口型",
+          "Generate audio from source guide": "照源音频参考，生成新声音",
+          "Use source soundtrack only": "只用源音轨",
+          "No final audio": "静音（不出声音）"
+        }
+      },
+      "lip_sync_options": {
+        "name": "口型同步选项"
+      }
+    }
+  },
+  "MiniMaxH3ChainLoopStart": {
+    "display_name": "循环开始",
+    "inputs": {
+      "plan": {
+        "name": "计划（来自生产计划）"
+      },
+      "start_clip": {
+        "name": "从第几段开始"
+      },
+      "scene_range": {
+        "name": "只跑这段区间"
+      },
+      "verify_resume_history": {
+        "name": "校验断点历史"
+      },
+      "external_context": {
+        "name": "外部视频接续"
+      },
+      "source_timeline": {
+        "name": "源素材时间轴"
+      },
+      "tagged_references": {
+        "name": "标签参考（Ref2VA）"
+      }
+    }
+  },
+  "MiniMaxH3ChainCurrent": {
+    "display_name": "当前这一段（提示词/时长/种子）",
+    "inputs": {
+      "state": {
+        "name": "当前状态"
+      },
+      "align_audio_reference": {
+        "name": "对齐音频参考"
+      }
+    }
+  },
+  "MiniMaxH3ChainContext": {
+    "display_name": "接上文（latent/画面/音频）",
+    "inputs": {
+      "state": {
+        "name": "当前状态"
+      },
+      "conditioning": {
+        "name": "条件（来自 Ref2VA）"
+      },
+      "vae": {
+        "name": "视频 VAE"
+      },
+      "latent": {
+        "name": "空白 latent（本段）"
+      },
+      "audio_vae": {
+        "name": "音频 VAE"
+      },
+      "model": {
+        "name": "模型"
+      },
+      "drift_sigmas": {
+        "name": "漂移 sigma 计划"
+      },
+      "lip_sync_voice": {
+        "name": "人声音轨（口型同步）"
+      }
+    }
+  },
+  "MiniMaxH3LoopTrim": {
+    "display_name": "裁掉衔接帧",
+    "inputs": {
+      "images": {
+        "name": "画面（本段解码）"
+      },
+      "trim_frames": {
+        "name": "要裁掉的帧数"
+      },
+      "audio": {
+        "name": "音频"
+      },
+      "fps": {
+        "name": "帧率"
+      },
+      "match_tail": {
+        "name": "尾部对齐"
+      },
+      "state": {
+        "name": "当前状态"
+      },
+      "audio_trim_mode": {
+        "name": "音频裁剪方式"
+      }
+    }
+  },
+  "MiniMaxH3ChainSegmentSave": {
+    "display_name": "保存这一段（出片+断点）",
+    "inputs": {
+      "state": {
+        "name": "当前状态"
+      },
+      "images": {
+        "name": "裁好的画面（交付帧数）"
+      },
+      "sampled_latent": {
+        "name": "采样 latent（未解码）"
+      },
+      "audio": {
+        "name": "音频"
+      },
+      "images_with_overlap": {
+        "name": "带重叠画面（可混合）"
+      },
+      "denoised_latent": {
+        "name": "干净 latent（denoised）"
+      }
+    }
+  },
+  "MiniMaxH3ChainReview": {
+    "display_name": "逐段审核",
+    "inputs": {
+      "state": {
+        "name": "当前状态"
+      },
+      "segment": {
+        "name": "本段成品"
+      },
+      "enabled": {
+        "name": "启用"
+      },
+      "play_notification_sound": {
+        "name": "完成响铃"
+      },
+      "auto_continue_timeout_minutes": {
+        "name": "自动继续（分钟）"
+      },
+      "unload_models_while_waiting": {
+        "name": "等待时卸载模型"
+      },
+      "assemble_partial_on_stop": {
+        "name": "停下时合成已有片段"
+      },
+      "partial_audio_source": {
+        "name": "半成品音频来源"
+      },
+      "audio": {
+        "name": "音频"
+      },
+      "candidate_count": {
+        "name": "候选条数"
+      },
+      "review_each_candidate": {
+        "name": "每条候选都审"
+      },
+      "pending_review": {
+        "name": "延后审核（批量存后停）"
+      }
+    }
+  },
+  "MiniMaxH3ChainLoopEnd": {
+    "display_name": "循环结束（交出接力棒）",
+    "inputs": {
+      "flow": {
+        "name": "循环体（直连循环开始）"
+      },
+      "state": {
+        "name": "当前状态"
+      },
+      "images": {
+        "name": "本段画面"
+      },
+      "sampled_latent": {
+        "name": "采样 latent（未解码）"
+      },
+      "segment": {
+        "name": "本段成品"
+      },
+      "between_scene_cleanup": {
+        "name": "段间清理"
+      },
+      "execution_mode": {
+        "name": "执行方式"
+      }
+    }
+  },
+  "MiniMaxH3ChainAssemble": {
+    "display_name": "合成成片",
+    "inputs": {
+      "manifest": {
+        "name": "片段清单"
+      },
+      "audio_source": {
+        "name": "音频来源"
+      },
+      "filename": {
+        "name": "文件名"
+      },
+      "audio_bitrate": {
+        "name": "音频码率"
+      },
+      "copy_to_output": {
+        "name": "复制到 output 目录"
+      },
+      "output_subfolder": {
+        "name": "输出子目录"
+      },
+      "blend_schedule": {
+        "name": "混合计划"
+      },
+      "boundary_tone_match": {
+        "name": "接缝色调匹配"
+      },
+      "color_stabilization": {
+        "name": "全片色彩稳定"
+      },
+      "source_timeline": {
+        "name": "源素材时间轴"
+      },
+      "blend_video_vae": {
+        "name": "混合用视频 VAE"
+      },
+      "delete_checkpoints_after_assembly": {
+        "name": "合成后删断点"
+      },
+      "generated_audio_join": {
+        "name": "生成音频拼接方式"
+      }
+    }
+  },
+  "MiniMaxH3ChainManifestLoad": {
+    "display_name": "载入清单（恢复进度）",
+    "inputs": {
+      "plan": {
+        "name": "计划"
+      },
+      "external_context": {
+        "name": "外部视频接续"
+      },
+      "source_timeline": {
+        "name": "源素材时间轴"
+      }
+    }
+  },
+  "MiniMaxH3ChainCheckpointManager": {
+    "display_name": "断点管理",
+    "inputs": {
+      "selection_json": {
+        "name": "选择记录（JSON）"
+      },
+      "plan": {
+        "name": "计划"
+      }
+    }
+  },
+  "BExplainsLoadRefPacksReferences": {
+    "display_name": "载入资产包（整场）",
+    "inputs": {
+      "filename": {
+        "name": "文件名"
+      }
+    }
+  },
+  "BExplainsRefPackToH3": {
+    "display_name": "资产包 → 出片条件",
+    "inputs": {
+      "model": {
+        "name": "模型"
+      },
+      "clip": {
+        "name": "文本编码器（CLIP）"
+      },
+      "references": {
+        "name": "资产包"
+      },
+      "prompt": {
+        "name": "提示词"
+      },
+      "negative_prompt": {
+        "name": "负向提示词"
+      },
+      "width": {
+        "name": "宽"
+      },
+      "height": {
+        "name": "高"
+      },
+      "length": {
+        "name": "帧数（1-4 为图片张数）"
+      },
+      "auto_outfit": {
+        "name": "自动换装"
+      },
+      "vae": {
+        "name": "视频 VAE"
+      },
+      "log_performance": {
+        "name": "打印耗时日志"
+      },
+      "compress_motion": {
+        "name": "完整参考片段"
+      },
+      "allow_raw_prompt": {
+        "name": "允许手写结构化提示词"
+      },
+      "generation_mode": {
+        "name": "出图/出视频"
+      },
+      "use_only_referenced": {
+        "name": "只送点名资产"
+      }
+    }
+  },
+  "BExplainsLoadRefPack": {
+    "display_name": "载入单个资产包",
+    "inputs": {
+      "filename": {
+        "name": "文件名"
+      },
+      "enabled": {
+        "name": "启用"
+      }
+    }
+  },
+  "BExplainsSaveRefPack": {
+    "display_name": "保存资产包",
+    "inputs": {
+      "refpack": {
+        "name": "单个资产包"
+      },
+      "filename": {
+        "name": "文件名"
+      },
+      "overwrite": {
+        "name": "允许覆盖"
+      }
+    }
+  },
+  "BExplainsSaveRefPacksReferences": {
+    "display_name": "保存整场资产包",
+    "inputs": {
+      "references": {
+        "name": "资产包"
+      },
+      "filename": {
+        "name": "文件名"
+      },
+      "overwrite": {
+        "name": "允许覆盖"
+      }
+    }
+  },
+  "BExplainsAddRefPack": {
+    "display_name": "赋予角色",
+    "inputs": {
+      "refpack": {
+        "name": "单个资产包"
+      },
+      "role": {
+        "name": "角色"
+      },
+      "references": {
+        "name": "资产包"
+      },
+      "alias": {
+        "name": "别名（可留空）"
+      }
+    }
+  },
+  "BExplainsH3EncodeImages": {
+    "display_name": "编码图片资产",
+    "inputs": {
+      "vae": {
+        "name": "视频 VAE"
+      },
+      "images": {
+        "name": "画面"
+      },
+      "name": {
+        "name": "包名"
+      },
+      "reference_megapixels": {
+        "name": "参考像素量（MP）"
+      }
+    }
+  },
+  "BExplainsH3EncodeAudio": {
+    "display_name": "编码音色资产",
+    "inputs": {
+      "audio_vae": {
+        "name": "音频 VAE"
+      },
+      "audio": {
+        "name": "音频"
+      },
+      "name": {
+        "name": "包名"
+      }
+    }
+  },
+  "BExplainsInspectRefPacks": {
+    "display_name": "资产预检（看映射）",
+    "inputs": {
+      "references": {
+        "name": "资产包"
+      },
+      "prompt": {
+        "name": "提示词"
+      },
+      "prompt_format": {
+        "name": "提示词格式"
+      },
+      "auto_outfit": {
+        "name": "自动换装"
+      },
+      "allow_raw_prompt": {
+        "name": "允许手写结构化提示词"
+      },
+      "vae": {
+        "name": "视频 VAE"
+      },
+      "audio_vae": {
+        "name": "音频 VAE"
+      },
+      "use_only_referenced": {
+        "name": "只送点名资产"
+      }
+    }
+  },
+  "BExplainsRefPacksPreviewText": {
+    "display_name": "预览文本",
+    "inputs": {
+      "text": {
+        "name": "文本"
+      }
+    }
+  }
+}
